@@ -2,174 +2,169 @@
 
 自动抓取 GitHub 官方热榜，由 AI 辅助生成中文摘要。
 
-> 更新时间: 2026-12-19 04:59 UTC
+> 更新时间: 2026-12-20 04:08 UTC
 
 
 ## 🔥 全球热榜 (General)
 
 | 排名 | 项目 | Stars | 简介 (AI/Raw) |
 | :--- | :--- | :--- | :--- |
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | 351,937 | 🤖 [llama-3.3-70b-versatile] 该项目是一个个人技能目录，直接从 claude 目录中获取技能信息。 |
-| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 3,860 | Cinematic launch films and motion design from code, directed by your coding agent. |
-| 3 | [openai/plugins](https://github.com/openai/plugins) | 11,945 | 🤖 [llama-3.3-70b-versatile] OpenAI Plugins项目提供了一组插件，用于扩展和增强OpenAI模型的功能和能力。 |
-| 4 | [php/php-src](https://github.com/php/php-src) | 41,971 | The PHP Interpreter |
-| 5 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 6,526 | Skills for the Gemini API, SDK and model/agent interactions |
-| 6 | [commaai/openpilot](https://github.com/commaai/openpilot) | 65,785 | 🤖 [llama-3.3-70b-versatile] openpilot是一个机器人操作系统，目前可以升级300多款支持的汽车的驾驶辅助系统。 |
-| 7 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 73,414 | 🤖 [llama-3.3-70b-versatile] 该项目旨在实践和改进Claude代码的最佳实践。 |
-| 8 | [obra/superpowers](https://github.com/obra/superpowers) | 340,380 | 🤖 [llama-3.3-70b-versatile] 该项目是一个代理技能框架和软件开发方法论，旨在提供有效的解决方案。 |
-| 9 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | 3,933 | Open, Multi-modal Catalog for Data & AI |
-| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 10,487 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
+| 1 | [google/GNM](https://github.com/google/GNM) | 2,772 | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 5,107 | Cinematic launch films and motion design from code, directed by your coding agent. |
+| 3 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 52,058 | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and pla... |
+| 4 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 402 | ⛔ [总星数 402 < 500] The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image,... |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | 352,921 | 🤖 [llama-3.3-70b-versatile] 该项目是一个个人技能目录，直接从 claude 目录中获取技能信息。 |
+| 6 | [commaai/openpilot](https://github.com/commaai/openpilot) | 66,143 | 🤖 [llama-3.3-70b-versatile] openpilot是一个机器人操作系统，目前可以升级300多款支持的汽车的驾驶辅助系统。 |
+| 7 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 11,005 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
+| 8 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | 4,076 | 🤖 [llama-3.3-70b-versatile] NVIDIA/physicsnemo是一个开源的深度学习框架，用于构建、训练和微调使用最新物理机器学习方法的深度学习模型。 |
+| 9 | [antirez/ds4](https://github.com/antirez/ds4) | 24,823 | 🤖 [llama-3.3-70b-versatile] DeepSeek 4 是一个本地推理引擎，支持 Metal、CUDA 和 ROCm，用于 Flash 和 PRO 的深度学习模型部署。 |
+| 10 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 15,641 | 🤖 [llama-3.3-70b-versatile] HexStrike AI MCP Agents是一个高级服务器，允许AI代理（如Claude、GPT、Copilot等）自主运行150多种网络安全工具，实现自动化渗透测试、漏洞发现、Bug Bounty自动化和安全研究。 |
 
 ## 🐹 Go 语言热门
 
 | 排名 | 项目 | Stars | 简介 (AI/Raw) |
 | :--- | :--- | :--- | :--- |
-| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 41,065 | 🤖 [llama-3.3-70b-versatile] 该项目是一个安全扫描工具，用于检测容器、Kubernetes、代码仓库、云环境等中的漏洞、配置错误、秘密信息和软件物料清单。 |
-| 2 | [gofiber/fiber](https://github.com/gofiber/fiber) | 41,094 | ⚡️ Express inspired web framework written in Go |
-| 3 | [traefik/traefik](https://github.com/traefik/traefik) | 66,018 | 🤖 [llama-3.3-70b-versatile] Traefik是一个云原生应用代理，用于管理和路由流量到微服务应用。 |
-| 4 | [skydive-project/skydive](https://github.com/skydive-project/skydive) | 3,094 | An open source real-time network topology and protocols analyzer |
-| 5 | [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | 30,191 | 🤖 [llama-3.3-70b-versatile] 该项目的核心功能是查找、验证和分析泄露的凭证。 |
-| 6 | [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) | 47,731 | 🤖 [llama-3.3-70b-versatile] Sub2API-CRS2 是一个开源中转服务，实现 Claude、Openai 、Gemini、Antigravity 等订阅服务的统一接入和拼车共享。 |
-| 7 | [golang/go](https://github.com/golang/go) | 138,374 | 🤖 [llama-3.3-70b-versatile] Go是一种静态类型、编译型、并发支持的编程语言，用于构建可靠、简单、效率高的软件系统。 |
-| 8 | [kedacore/keda](https://github.com/kedacore/keda) | 10,787 | 🤖 [llama-3.3-70b-versatile] KEDA是一个基于Kubernetes的事件驱动自动缩放组件，用于根据事件动态调整容器的规模。 |
-| 9 | [getopenpost/openpost](https://github.com/getopenpost/openpost) | 1,163 | Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted. |
-| 10 | [argoproj/argo-workflows](https://github.com/argoproj/argo-workflows) | 17,169 | 🤖 [llama-3.3-70b-versatile] Argo Workflows是一个基于Kubernetes的工作流引擎，用于自动化和管理复杂的工作流程。 |
+| 1 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 41,211 | 🤖 [llama-3.3-70b-versatile] 该项目是一个安全扫描工具，用于检测容器、Kubernetes、代码仓库、云环境等中的漏洞、配置错误、秘密信息和软件物料清单。 |
+| 2 | [mudler/LocalAI](https://github.com/mudler/LocalAI) | 50,970 | 🤖 [llama-3.3-70b-versatile] LocalAI是一个开源的AI引擎，允许在任何硬件上运行各种AI模型，无需GPU支持。 |
+| 3 | [betterleaks/betterleaks](https://github.com/betterleaks/betterleaks) | 3,580 | Find leaked secrets everywhere. |
+| 4 | [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | 3,742 | 🤖 [llama-3.3-70b-versatile] 该项目使用人工智能代理群实现自动化渗透测试，集成多种安全工具，支持漏洞赏金、持续监控和CTF模式。 |
+| 5 | [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) | 6,400 | 🤖 [llama-3.3-70b-versatile] 该项目是一个待办事项应用，用于组织和管理个人生活中的任务和事件。 |
+| 6 | [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | 1,272 | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own ... |
+| 7 | [agentscope-ai/AgentTeams](https://github.com/agentscope-ai/AgentTeams) | 6,372 | An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms. |
+| 8 | [krishnassh/gophertube](https://github.com/krishnassh/gophertube) | 1,017 | A modern terminal user interface for searching and watching YouTube videos using mpv and chafa. |
+| 9 | [eugenioenko/ttt](https://github.com/eugenioenko/ttt) | 1,411 | TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single bina... |
+| 10 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 36,562 | 🤖 [llama-3.3-70b-versatile] 该项目是一个全自动化的AI代理系统，能够执行复杂的渗透测试任务。 |
 
 ## 🐍 Python 热门
 
 | 排名 | 项目 | Stars | 简介 (AI/Raw) |
 | :--- | :--- | :--- | :--- |
-| 1 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 6,526 | Skills for the Gemini API, SDK and model/agent interactions |
-| 2 | [commaai/openpilot](https://github.com/commaai/openpilot) | 65,786 | 🤖 [llama-3.3-70b-versatile] openpilot是一个机器人操作系统，目前可以升级300多款支持的汽车的驾驶辅助系统。 |
-| 3 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | 3,499 | 🤖 [llama-3.3-70b-versatile] 该项目是一个社区维护的硬件插件，用于在Ascend平台上运行大语言模型（vLLM）。 |
-| 4 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | 3,786 | 🤖 [llama-3.3-70b-versatile] NVIDIA/physicsnemo是一个开源的深度学习框架，用于构建、训练和微调使用最新物理机器学习方法的深度学习模型。 |
-| 5 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 50,170 | 🤖 [llama-3.3-70b-versatile] 该项目是一个由Anthropic官方管理的高质量Claude代码插件目录。 |
-| 6 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,287 | 🤖 [llama-3.3-70b-versatile] 该项目是一个Python SDK和代理服务器（AI网关），用于以OpenAI或本地格式调用100多个大语言模型（LLM）API，并提供成本跟踪、防护、负载均衡和日志记录功能。 |
-| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 40,250 | 🤖 [llama-3.3-70b-versatile] Vibe-Trading是一个个人交易代理项目，旨在为用户提供个性化的交易服务和支持。 |
-| 8 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 15,269 | 🤖 [llama-3.3-70b-versatile] HexStrike AI MCP Agents是一个高级服务器，允许AI代理（如Claude、GPT、Copilot等）自主运行150多种网络安全工具，实现自动化渗透测试、漏洞发现、Bug Bounty自动化和安全研究。 |
-| 9 | [timschneeb/awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) | 11,314 | Curated list of awesome Android apps making use of Shizuku |
-| 10 | [mbillow/localthings](https://github.com/mbillow/localthings) | 1,890 | Control your Samsung appliances from Home Assistant over your home network, with no cloud account. |
+| 1 | [google/GNM](https://github.com/google/GNM) | 2,772 | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| 2 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 52,058 | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and pla... |
+| 3 | [commaai/openpilot](https://github.com/commaai/openpilot) | 66,143 | 🤖 [llama-3.3-70b-versatile] openpilot是一个机器人操作系统，目前可以升级300多款支持的汽车的驾驶辅助系统。 |
+| 4 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | 4,076 | 🤖 [llama-3.3-70b-versatile] NVIDIA/physicsnemo是一个开源的深度学习框架，用于构建、训练和微调使用最新物理机器学习方法的深度学习模型。 |
+| 5 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 15,641 | 🤖 [llama-3.3-70b-versatile] HexStrike AI MCP Agents是一个高级服务器，允许AI代理（如Claude、GPT、Copilot等）自主运行150多种网络安全工具，实现自动化渗透测试、漏洞发现、Bug Bounty自动化和安全研究。 |
+| 6 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 7,009 | Skills for the Gemini API, SDK and model/agent interactions |
+| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 40,599 | 🤖 [llama-3.3-70b-versatile] Vibe-Trading是一个个人交易代理项目，旨在为用户提供个性化的交易服务和支持。 |
+| 8 | [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | 18,089 | FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently. |
+| 9 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | 76,590 | Open Data Platform for analysts, quants and AI agents. |
+| 10 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 148,580 | 🤖 [llama-3.3-70b-versatile] 该项目提供了100多个AI智能代理和RAG应用程序的示例代码，可以克隆、自定义和部署。 |
 
 ## 🟨 JavaScript/TypeScript 热门
 
 | 排名 | 项目 | Stars | 简介 (AI/Raw) |
 | :--- | :--- | :--- | :--- |
-| 1 | [openai/plugins](https://github.com/openai/plugins) | 11,945 | 🤖 [llama-3.3-70b-versatile] OpenAI Plugins项目提供了一组插件，用于扩展和增强OpenAI模型的功能和能力。 |
-| 2 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 130,974 | 🤖 [llama-3.3-70b-versatile] Taste-Skill项目旨在为AI赋予“好品位”，避免生成枯燥、通用的内容。 |
-| 3 | [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | 41,391 | 🤖 [llama-3.3-70b-versatile] 该项目是一个GitHub汉化插件，用于将GitHub的界面翻译成中文。 |
-| 4 | [piotrmocko/mzd-v74-tweaks](https://github.com/piotrmocko/mzd-v74-tweaks) | 81 | ⛔ [总星数 81 < 500] A free USB installer for safely customizing the Mazda MZD Connect infotainment system, including themes, menus, HUD navigation, An... |
-| 5 | [chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry) | 54,858 | 🤖 [llama-3.3-70b-versatile] 该项目是一个全面收录唐宋两朝古诗词的数据库，收录了近1.4万古诗人、5.5万首唐诗、26万首宋诗和2.1万首词。 |
+| 1 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 404 | ⛔ [总星数 404 < 500] The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image,... |
+| 2 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 131,327 | 🤖 [llama-3.3-70b-versatile] Taste-Skill项目旨在为AI赋予“好品位”，避免生成枯燥、通用的内容。 |
+| 3 | [openai/plugins](https://github.com/openai/plugins) | 12,254 | 🤖 [llama-3.3-70b-versatile] OpenAI Plugins项目提供了一组插件，用于扩展和增强OpenAI模型的功能和能力。 |
+| 4 | [nodejs/node](https://github.com/nodejs/node) | 122,620 | 🤖 [llama-3.3-70b-versatile] Node.js是一个JavaScript运行时环境，允许开发者在服务器端运行JavaScript代码。 |
+| 5 | [Neet-Nestor/Telegram-Media-Downloader](https://github.com/Neet-Nestor/Telegram-Media-Downloader) | 7,118 | 🤖 [llama-3.3-70b-versatile] 该脚本允许用户从Telegram网页版下载图片和视频，即使群组限制了下载功能。 |
+| 6 | [Javis603/token-monitor](https://github.com/Javis603/token-monitor) | 4,755 | Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cur... |
+| 7 | [chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry) | 54,879 | 🤖 [llama-3.3-70b-versatile] 该项目是一个全面收录唐宋两朝古诗词的数据库，收录了近1.4万古诗人、5.5万首唐诗、26万首宋诗和2.1万首词。 |
+| 8 | [helloyanis/age-verification-bypass](https://github.com/helloyanis/age-verification-bypass) | 1,799 | Extension to bypass age verification on some websites |
+| 9 | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 74,916 | 🤖 [llama-3.3-70b-versatile] 该项目提取和整理了来自多家公司（如Anthropic、OpenAI、Google和xAI）的系统提示，包括各种语言模型和AI工具的提示。 |
 
 ## ☕ Java 热门
 
 | 排名 | 项目 | Stars | 简介 (AI/Raw) |
 | :--- | :--- | :--- | :--- |
-| 1 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | 3,933 | Open, Multi-modal Catalog for Data & AI |
-| 2 | [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) | 16,108 | 🤖 [llama-3.3-70b-versatile] OpenMetadata是一个统一的元数据平台，用于数据发现、数据可观察性和数据治理，依靠中央元数据仓库、列级别的血缘关系和无缝的团队协作。 |
-| 3 | [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) | 81,990 | 🤖 [llama-3.3-70b-versatile] Spring Boot帮助你用最少的配置创建基于Spring的生产级应用和服务。 |
-| 4 | [OpenAPITools/openapi-generator](https://github.com/OpenAPITools/openapi-generator) | 26,919 | 🤖 [llama-3.3-70b-versatile] OpenAPI Generator是一个可以根据OpenAPI规范自动生成API客户端库、服务器端代码、文档和配置的工具。 |
-| 5 | [TheAlgorithms/Java](https://github.com/TheAlgorithms/Java) | 67,558 | 🤖 [llama-3.3-70b-versatile] 该项目实现了各种算法的Java版本。 |
-| 6 | [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager) | 1,011 | Dual pane Android file manager with focus on APKs |
-| 7 | [agentscope-ai/agentscope-java](https://github.com/agentscope-ai/agentscope-java) | 6,693 | 🤖 [llama-3.3-70b-versatile] AgentScope Java是一个面向代理编程的Java框架，用于构建大型语言模型（LLM）应用。 |
-| 8 | [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | 12,329 | 🤖 [llama-3.3-70b-versatile] 该项目是一个MCP（微控制器协议）服务器，用于支持Ghidra逆向工程工具。 |
-| 9 | [iluwatar/java-design-patterns](https://github.com/iluwatar/java-design-patterns) | 94,986 | 🤖 [llama-3.3-70b-versatile] 该项目实现了Java语言版本的各种设计模式。 |
-| 10 | [beemdevelopment/Aegis](https://github.com/beemdevelopment/Aegis) | 13,858 | A free, secure and open source app for Android to manage your 2-step verification tokens. |
+| 1 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | 4,211 | Open, Multi-modal Catalog for Data & AI |
+| 2 | [hxreborn/morphe-patches](https://github.com/hxreborn/morphe-patches) | 790 | 🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ ap... |
+| 3 | [aleixrodriala/newtube](https://github.com/aleixrodriala/newtube) | 1,261 | SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code si... |
+| 4 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 38,457 | 🤖 [llama-3.3-70b-versatile] Keycloak是一个开源的身份和访问管理系统，提供用户身份验证、授权和管理服务。 |
+| 5 | [spring-projects/spring-boot](https://github.com/spring-projects/spring-boot) | 82,014 | 🤖 [llama-3.3-70b-versatile] Spring Boot帮助你用最少的配置创建基于Spring的生产级应用和服务。 |
+| 6 | [kunal-kushwaha/DSA-Bootcamp-Java](https://github.com/kunal-kushwaha/DSA-Bootcamp-Java) | 24,303 | 🤖 [llama-3.3-70b-versatile] 该项目是一个Java数据结构和算法的学习仓库，包含代码示例、作业和笔记，用于帮助开发者准备面试。 |
+| 7 | [halo-dev/halo](https://github.com/halo-dev/halo) | 40,748 | 🤖 [llama-3.3-70b-versatile] Halo 是一款开源建站工具，能够帮助用户轻松创建个人博客、知识库、企业官网、在线商城等多种类型的网站。 |
+| 8 | [iflytek/skillhub](https://github.com/iflytek/skillhub) | 5,582 | 🤖 [llama-3.3-70b-versatile] 该项目是一个自托管、开源的企业智能代理技能注册中心，支持技能包的发布、版本管理、基于RBAC的权限控制和审计日志记录，并可部署在本地环境中。 |
+| 9 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48,841 | 🤖 [llama-3.3-70b-versatile] JeecgBoot 是一款 AI 驱动的低代码平台，提供“零代码”和“代码生成”双模式，能够快速生成前后端代码和建表 SQL，帮助开发者高效完成 Java 项目的开发。 |
+| 10 | [jeequan/jeepay](https://github.com/jeequan/jeepay) | 6,703 | 🤖 [llama-3.3-70b-versatile] Jeepay是一套开源支付系统，支持多渠道服务商和普通商户模式，集成微信支付、支付宝、云闪付等主流支付渠道的聚合码支付功能。 |
 
 ## 🦀 Rust 热门
 
 | 排名 | 项目 | Stars | 简介 (AI/Raw) |
 | :--- | :--- | :--- | :--- |
-| 1 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 10,487 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
-| 2 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 128,114 | 🤖 [llama-3.3-70b-versatile] 该项目是一个设计语言，旨在提高AI在设计方面的能力。 |
-| 3 | [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | 4,765 | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. |
-| 4 | [trycua/cua](https://github.com/trycua/cua) | 36,334 | 🤖 [llama-3.3-70b-versatile] 该项目提供开源基础设施，用于训练和评估能够控制全桌面环境（包括macOS、Linux和Windows）的AI代理。 |
-| 5 | [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) | 5,120 | Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes. |
-| 6 | [longbridge/nsh](https://github.com/longbridge/nsh) | 5,085 | Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. |
-| 7 | [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) | 17,128 | 🤖 [llama-3.3-70b-versatile] 该项目旨在为智能代理的命令行界面提供长期记忆解决方案，并促进不同代理供应商之间的交接。 |
-| 8 | [oxc-project/oxc](https://github.com/oxc-project/oxc) | 23,904 | 🤖 [llama-3.3-70b-versatile] oxc项目是一个高性能的JavaScript工具集合。 |
-| 9 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 234,207 | 🤖 [llama-3.3-70b-versatile] 该项目是一个开源的编码代理，旨在提供自动化编码和代码辅助功能。 |
-| 10 | [peetzweg/opendisplay](https://github.com/peetzweg/opendisplay) | 7,015 | Turn any screen into a second monitor: use an iPhone, iPad, Android device or spare laptop as a true extended display for your Mac or Linux computer. |
+| 1 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 11,006 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
+| 2 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | 234,489 | 🤖 [llama-3.3-70b-versatile] 该项目是一个开源的编码代理，旨在提供自动化编码和代码辅助功能。 |
+| 3 | [cube-js/cube](https://github.com/cube-js/cube) | 21,608 | 🤖 [llama-3.3-70b-versatile] Cube Core是一个开源的语义层项目，用于为人工智能、商业智能和嵌入式分析提供数据服务。 |
+| 4 | [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | 4,897 | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android. |
+| 5 | [longbridge/nsh](https://github.com/longbridge/nsh) | 5,194 | Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. |
+| 6 | [degenview/degenview](https://github.com/degenview/degenview) | 559 | Open-source TradingView alternative with Pine Script & MT5 support |
+| 7 | [FortoGraphy/prism-download-manager](https://github.com/FortoGraphy/prism-download-manager) | 5,858 | Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-... |
+| 8 | [huggingface/tokenizers](https://github.com/huggingface/tokenizers) | 11,437 | 🤖 [llama-3.3-70b-versatile] 该项目提供了快速、最先进的、针对研究和生产环境优化的标记器。 |
+| 9 | [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | 44,045 | 🤖 [llama-3.3-70b-versatile] 该项目是一个网络流量监控工具，帮助用户舒适地监视自己的互联网流量。 |
 
 ## cpp C/C++ 热门
 
 | 排名 | 项目 | Stars | 简介 (AI/Raw) |
 | :--- | :--- | :--- | :--- |
-| 1 | [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf) | 72,244 | 🤖 [llama-3.3-70b-versatile] Protocol Buffers 是一种由 Google 开发的数据交换格式，用于高效地序列化和反序列化结构化数据。 |
-| 2 | [elalish/manifold](https://github.com/elalish/manifold) | 2,510 | Geometry library for topological robustness |
-| 3 | [esphome/esphome](https://github.com/esphome/esphome) | 12,311 | 🤖 [llama-3.3-70b-versatile] ESPHome是一个系统，通过简单的配置文件控制ESP32、ESP8266、BK72xx、RP2040等设备，并支持通过家庭自动化系统远程控制。 |
-| 4 | [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) | 8,956 | Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offli... |
-| 5 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 13,895 | 🤖 [llama-3.3-70b-versatile] OpenVINO是一个开源工具包，用于优化和部署人工智能推理。 |
-| 6 | [google-ai-edge/LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) | 7,149 | 🤖 [llama-3.3-70b-versatile] LiteRT-LM是一个用于在边缘设备上部署大型语言模型的高性能开源推理框架。 |
-| 7 | [yhirose/cpp-httplib](https://github.com/yhirose/cpp-httplib) | 17,047 | A C++ header-only HTTP/HTTPS server and client library |
-| 8 | [ROCm/rocm-systems](https://github.com/ROCm/rocm-systems) | 598 | super repo for rocm systems projects |
-| 9 | [ai-dynamo/nixl](https://github.com/ai-dynamo/nixl) | 1,425 | 🤖 [llama-3.3-70b-versatile] NIXL是一个用于优化NVIDIA GPU上深度学习模型推理的库，提供高效的数据传输和模型执行功能。 |
-| 10 | [nlohmann/json](https://github.com/nlohmann/json) | 51,138 | 🤖 [llama-3.3-70b-versatile] 该项目提供了一个用于现代C++的JSON库，允许用户轻松地解析、生成和操作JSON数据。 |
+| 1 | [google-ai-edge/LiteRT](https://github.com/google-ai-edge/LiteRT) | 3,748 | 🤖 [llama-3.3-70b-versatile] LiteRT是谷歌的设备端框架，用于在边缘平台上高效部署机器学习和通用人工智能模型。 |
+| 2 | [project-chip/connectedhomeip](https://github.com/project-chip/connectedhomeip) | 9,043 | 🤖 [llama-3.3-70b-versatile] Matter（原Project CHIP）项目旨在简化物联网设备的开发和兼容性，实现不同设备之间的无缝连接。 |
+| 3 | [mw00/project-maya](https://github.com/mw00/project-maya) | 4,265 | Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Lin... |
+| 4 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | 10,885 | 🤖 [llama-3.3-70b-versatile] Deepseek-ai/3FS是一个高性能的分布式文件系统，旨在解决AI训练和推理工作负载的挑战。 |
+| 5 | [Inginnng/EditHere](https://github.com/Inginnng/EditHere) | 2,198 | EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。 |
+| 6 | [opentoonz/opentoonz](https://github.com/opentoonz/opentoonz) | 8,546 | 🤖 [llama-3.3-70b-versatile] OpenToonz是一个开源的全功能2D动画创作软件。 |
+| 7 | [JakeATX/llamAmpere](https://github.com/JakeATX/llamAmpere) | 647 | llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp=1): 370TPS (6.3K prefill) at 100k depth on qwe... |
+| 8 | [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) | 200,266 | 🤖 [llama-3.3-70b-versatile] TensorFlow是一个开源的机器学习框架，提供了广泛的工具和资源用于构建和训练机器学习模型。 |
+| 9 | [assimp/assimp](https://github.com/assimp/assimp) | 13,397 | 🤖 [llama-3.3-70b-versatile] 该项目是一个开源的3D模型导入库，支持加载40多种3D文件格式，并将其统一转换为一个清晰的数据结构。 |
+| 10 | [ocornut/imgui](https://github.com/ocornut/imgui) | 77,544 | 🤖 [llama-3.3-70b-versatile] 该项目是一个轻量级的C++图形用户界面库，具有最小的依赖性。 |
 
 ## 🔷 C# 热门
 
 | 排名 | 项目 | Stars | 简介 (AI/Raw) |
 | :--- | :--- | :--- | :--- |
-| 1 | [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient) | 380 | ⛔ [总星数 380 < 500] Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi. |
-| 2 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 2,298 | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, li... |
-| 3 | [Facepunch/sbox-mounts](https://github.com/Facepunch/sbox-mounts) | 86 | ⛔ [无描述] 无描述 |
-| 4 | [Facepunch/sbox-public](https://github.com/Facepunch/sbox-public) | 6,728 | 🤖 [llama-3.3-70b-versatile] s&box是一个基于Valve的Source 2和最新的.NET技术的现代游戏引擎，提供了一个直观的编辑器用于创建游戏。 |
-| 5 | [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI) | 27,847 | 🤖 [llama-3.3-70b-versatile] UniGetUI是一个图形界面工具，用于管理和统一多个包管理器。 |
-| 6 | [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) | 16,798 | 🤖 [llama-3.3-70b-versatile] 该项目允许AI助手通过本地MCP客户端直接与Unity编辑器交互，实现管理资产、控制场景、编辑脚本和自动化任务等功能。 |
-| 7 | [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) | 56,585 | 🤖 [llama-3.3-70b-versatile] 该项目旨在为每个系统提供PowerShell支持。 |
-| 8 | [dotnet/skills](https://github.com/dotnet/skills) | 6,591 | 🤖 [llama-3.3-70b-versatile] 该项目为AI编码代理提供.NET和C#技能的仓库，以辅助其编码工作。 |
-| 9 | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | 6,077 | 🤖 [llama-3.3-70b-versatile] 这个项目是Azure SDK for .NET的开发仓库，用于为.NET开发者提供Azure服务的SDK。 |
-| 10 | [k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer) | 33,743 | 🤖 [llama-3.3-70b-versatile] 该项目是一个高级用户体验和互操作性扩展，用于增强Wand（WeMod）应用程序的功能。 |
+| 1 | [k1tbyte/Wand-Enhancer](https://github.com/k1tbyte/Wand-Enhancer) | 33,753 | 🤖 [llama-3.3-70b-versatile] 该项目是一个高级用户体验和互操作性扩展，用于增强Wand（WeMod）应用程序的功能。 |
+| 2 | [VlcekM/MeitouClient](https://github.com/VlcekM/MeitouClient) | 415 | ⛔ [总星数 415 < 500] Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi. |
+| 3 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 2,348 | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, li... |
+| 4 | [dotnet/skills](https://github.com/dotnet/skills) | 6,592 | 🤖 [llama-3.3-70b-versatile] 该项目为AI编码代理提供.NET和C#技能的仓库，以辅助其编码工作。 |
+| 5 | [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | 60,700 | 🤖 [llama-3.3-70b-versatile] Jellyfin是一个免费的媒体系统，提供服务器后端和API，用于管理和播放媒体文件。 |
+| 6 | [stride3d/stride](https://github.com/stride3d/stride) | 8,013 | 🤖 [llama-3.3-70b-versatile] Stride是一个免费开源的跨平台C#游戏引擎。 |
+| 7 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 23,098 | 🤖 [llama-3.3-70b-versatile] Lean算法交易引擎是一个开源的、支持Python和C#的交易平台，用于构建、回测和执行算法交易策略。 |
+| 8 | [babalae/better-genshin-impact](https://github.com/babalae/better-genshin-impact) | 18,949 | 🤖 [llama-3.3-70b-versatile] 该项目是一个原神自动化工具，提供自动拾取、自动剧情、全自动钓鱼、自动刷本等多种功能。 |
+| 9 | [PCL-Community/PCL-CE](https://github.com/PCL-Community/PCL-CE) | 5,302 | 🤖 [llama-3.3-70b-versatile] PCL 社区版是一个由社区开发者维护和管理的项目。 |
+| 10 | [DataDog/dd-trace-dotnet](https://github.com/DataDog/dd-trace-dotnet) | 577 | 🤖 [llama-3.3-70b-versatile] 该项目是一个用于将应用性能监控（APM）数据发送到Datadog的.NET客户端库。 |
 
 ## 🎯 TypeScript 热门
 
 | 排名 | 项目 | Stars | 简介 (AI/Raw) |
 | :--- | :--- | :--- | :--- |
-| 1 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 3,864 | Cinematic launch films and motion design from code, directed by your coding agent. |
-| 2 | [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os) | 12,098 | Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems. |
-| 3 | [morluto/rea](https://github.com/morluto/rea) | 503,887 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools |
-| 4 | [YishenTu/claudian](https://github.com/YishenTu/claudian) | 16,323 | 🤖 [llama-3.3-70b-versatile] 该项目是一个Obsidian插件，用于将Claude Code/Codex集成到您的Obsidian库中，作为一个AI协作者。 |
-| 5 | [monid-ai/monid](https://github.com/monid-ai/monid) | 6,210 | Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 |
-| 6 | [yikart/AiToEarn](https://github.com/yikart/AiToEarn) | 30,288 | 🤖 [llama-3.3-70b-versatile] 该项目利用人工智能技术来赚取收入。 |
-| 7 | [stablyai/orca](https://github.com/stablyai/orca) | 194,304 | 🤖 [llama-3.3-70b-versatile] Orca是一个允许用户使用自己的订阅运行多个编码代理的自动化开发环境（ADE），支持桌面和移动端使用。 |
-| 8 | [vega-org/vega-app](https://github.com/vega-org/vega-app) | 1,824 | A app to Play, Stream or Cast Media for andorid. |
-| 9 | [garrytan/gstack](https://github.com/garrytan/gstack) | 144,843 | 🤖 [llama-3.3-70b-versatile] 该项目实现了Garry Tan的Claude Code设置，集成了23个工具，模拟CEO、设计师、工程经理、发布经理、文档工程师和QA等角色，用于自动化和优化软件开发流程。 |
-| 10 | [davidondrej/cloudroom](https://github.com/davidondrej/cloudroom) | 2,747 | Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud. |
+| 1 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 5,108 | Cinematic launch films and motion design from code, directed by your coding agent. |
+| 2 | [immich-app/immich](https://github.com/immich-app/immich) | 122,210 | 🤖 [llama-3.3-70b-versatile] immich-app/immich是一个高性能的自托管照片和视频管理解决方案。 |
+| 3 | [pascalorg/editor](https://github.com/pascalorg/editor) | 26,392 | 🤖 [llama-3.3-70b-versatile] 该项目允许用户创建和分享三维建筑项目。 |
+| 4 | [CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff) | 14,915 | 🤖 [llama-3.3-70b-versatile] CodebuffAI/freebuff是一个免费的编码助手，能够帮助用户自动完成编码任务。 |
+| 5 | [yikart/AiToEarn](https://github.com/yikart/AiToEarn) | 30,491 | 🤖 [llama-3.3-70b-versatile] 该项目利用人工智能技术来赚取收入。 |
+| 6 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 23,125 | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. |
+| 7 | [westpoint-io/mimik](https://github.com/westpoint-io/mimik) | 2,699 | 🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖 |
+| 8 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 81,159 | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman,... |
+| 9 | [tobi/qmd](https://github.com/tobi/qmd) | 32,143 | mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local |
+| 10 | [AienTech/dossier](https://github.com/AienTech/dossier) | 6,164 | A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile. |
 
 ## 💜 Vue 热门
 
 | 排名 | 项目 | Stars | 简介 (AI/Raw) |
 | :--- | :--- | :--- | :--- |
-| 1 | [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) | 22,745 | 🤖 [llama-3.3-70b-versatile] FreeTube是一个开源的YouTube应用程序，旨在保护用户隐私。 |
-| 2 | [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) | 41,527 | 🤖 [llama-3.3-70b-versatile] 该项目是一个为开发者提供的在线工具集合，拥有良好的用户体验。 |
-| 3 | [docmirror/dev-sidecar](https://github.com/docmirror/dev-sidecar) | 25,530 | 🤖 [llama-3.3-70b-versatile] 该项目“docmirror/dev-sidecar”旨在通过加速GitHub、Git Clone、Git Release下载和Stack Overflow等服务，帮助开发者提高访问和下载速度。 |
-| 4 | [lissy93/dashy](https://github.com/lissy93/dashy) | 27,236 | 🤖 [llama-3.3-70b-versatile] 该项目是一个自托管的个人仪表盘，提供状态检查、widgets、主题、图标包、UI 编辑器等功能。 |
-| 5 | [frappe/helpdesk](https://github.com/frappe/helpdesk) | 3,554 | 🤖 [llama-3.3-70b-versatile] Frappe Helpdesk是一个现代化、简化的免费开源客户服务软件，用于管理和支持客户服务请求。 |
-| 6 | [RikkaApps/websites](https://github.com/RikkaApps/websites) | 490 | ⛔ [总星数 490 < 500] Websites for Rikka apps. |
-| 7 | [inovector/mixpost](https://github.com/inovector/mixpost) | 4,033 | 🤖 [llama-3.3-70b-versatile] 该项目是一个自托管的社交媒体内容管理工具，允许用户安排、发布和管理社交媒体内容，无需订阅和限制。 |
-| 8 | [vuejs/docs](https://github.com/vuejs/docs) | 3,245 | 🤖 [llama-3.3-70b-versatile] 该项目为Vue 3提供了详细的文档和说明。 |
-| 9 | [imsyy/home](https://github.com/imsyy/home) | 4,529 | 🤖 [llama-3.3-70b-versatile] 该项目是一个个人主页的源码仓库，提供了一个基本的主页模板和相关代码。 |
-| 10 | [hefengxian/my-ielts](https://github.com/hefengxian/my-ielts) | 4,627 | 🤖 [llama-3.3-70b-versatile] 该项目是一个雅思备考辅助工具，涵盖词汇、语法、听力和阅读等方面的练习和辅助功能。 |
+| 1 | [zyronon/TypeWords](https://github.com/zyronon/TypeWords) | 12,692 | Practice English, one strike, one step forward |
 
 ## 🤖 AI/ML 热门
 
 | 排名 | 项目 | Stars | 简介 (AI/Raw) |
 | :--- | :--- | :--- | :--- |
-| 1 | [lss233/kirara-ai](https://github.com/lss233/kirara-ai) | 19,565 | 🤖 可 DIY 的 多模态 AI 聊天机器人 \| 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 \| 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI \| 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 \| |
-| 2 | [gaotianliuyun/gao](https://github.com/gaotianliuyun/gao) | 8,461 | 🤖 [llama-3.3-70b-versatile] 该项目提供FongMi影视和tvbox的配置文件，供用户Fork和自用。 |
-| 3 | [coolsnowwolf/lede](https://github.com/coolsnowwolf/lede) | 31,620 | 🤖 [llama-3.3-70b-versatile] 该项目是LEDE（Linux Embedded Development Environment）源代码的精简版，用于构建嵌入式Linux系统。 |
-| 4 | [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 62,800 | 🤖 [llama-3.3-70b-versatile] 该项目旨在创建一个中国独立开发者项目列表，用于分享和展示各个开发者的作品和项目。 |
-| 5 | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 196,217 | 🤖 [llama-3.3-70b-versatile] 该项目分享GitHub上有趣、适合初学者的开源项目。 |
-| 6 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 48,406 | 🤖 [llama-3.3-70b-versatile] CowAgent是一个基于大模型的AI助理项目，能够主动思考、任务规划、访问外部资源、创造和执行技能，并支持多平台接入和多种模型选择。 |
-| 7 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48,831 | 🤖 [llama-3.3-70b-versatile] JeecgBoot 是一款 AI 驱动的低代码平台，提供“零代码”和“代码生成”双模式，能够快速生成前后端代码和建表 SQL，帮助开发者高效完成 Java 项目的开发。 |
-| 8 | [521xueweihan/GitHub520](https://github.com/521xueweihan/GitHub520) | 30,686 | 🤖 [llama-3.3-70b-versatile] 该项目的核心功能是解决GitHub访问时图裂、加载慢的问题，帮助用户更流畅地使用GitHub。 |
-| 9 | [whyour/qinglong](https://github.com/whyour/qinglong) | 20,195 | 🤖 [llama-3.3-70b-versatile] 这个项目是一个支持多种编程语言（Python3、JavaScript、Shell、Typescript）的定时任务管理平台。 |
-| 10 | [higress-group/higress](https://github.com/higress-group/higress) | 9,995 | 🤖 [llama-3.3-70b-versatile] Higress是一个原生支持AI的API网关，用于管理和代理AI服务的请求和响应。 |
+| 1 | [halo-dev/halo](https://github.com/halo-dev/halo) | 40,748 | 🤖 [llama-3.3-70b-versatile] Halo 是一款开源建站工具，能够帮助用户轻松创建个人博客、知识库、企业官网、在线商城等多种类型的网站。 |
+| 2 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | 48,841 | 🤖 [llama-3.3-70b-versatile] JeecgBoot 是一款 AI 驱动的低代码平台，提供“零代码”和“代码生成”双模式，能够快速生成前后端代码和建表 SQL，帮助开发者高效完成 Java 项目的开发。 |
+| 3 | [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | 196,445 | 🤖 [llama-3.3-70b-versatile] 该项目分享GitHub上有趣、适合初学者的开源项目。 |
+| 4 | [jeequan/jeepay](https://github.com/jeequan/jeepay) | 6,703 | 🤖 [llama-3.3-70b-versatile] Jeepay是一套开源支付系统，支持多渠道服务商和普通商户模式，集成微信支付、支付宝、云闪付等主流支付渠道的聚合码支付功能。 |
+| 5 | [ruanyf/weekly](https://github.com/ruanyf/weekly) | 110,581 | 🤖 [llama-3.3-70b-versatile] 该项目是一个每周五发布的科技爱好者周刊，分享科技相关的新闻、文章和资源。 |
+| 6 | [gaotianliuyun/gao](https://github.com/gaotianliuyun/gao) | 8,473 | 🤖 [llama-3.3-70b-versatile] 该项目提供FongMi影视和tvbox的配置文件，供用户Fork和自用。 |
+| 7 | [lss233/kirara-ai](https://github.com/lss233/kirara-ai) | 19,602 | 🤖 可 DIY 的 多模态 AI 聊天机器人 \| 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 \| 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI \| 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 \| |
+| 8 | [ccfos/nightingale](https://github.com/ccfos/nightingale) | 13,590 | 🤖 [llama-3.3-70b-versatile] Nightingale是一个监控和告警平台，提供实时数据监控和告警功能。 |
+| 9 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | 48,420 | 🤖 [llama-3.3-70b-versatile] CowAgent是一个基于大模型的AI助理项目，能够主动思考、任务规划、访问外部资源、创造和执行技能，并支持多平台接入和多种模型选择。 |
+| 10 | [d2l-ai/d2l-zh](https://github.com/d2l-ai/d2l-zh) | 83,045 | 🤖 [llama-3.3-70b-versatile] 该项目提供了一个可运行、可讨论的深度学习教程平台，面向中文读者，用于教学和学习深度学习知识。 |
 
 
 ## 🗂 历史归档 (Archives)
 
 | 日期 | 链接 |
 | :--- | :--- |
+| 2026-12-20 | [查看日报](./archives/2026-12-20.md) |
 | 2026-12-19 | [查看日报](./archives/2026-12-19.md) |
 | 2026-12-18 | [查看日报](./archives/2026-12-18.md) |
 | 2026-12-17 | [查看日报](./archives/2026-12-17.md) |
@@ -183,4 +178,3 @@
 | 2026-12-09 | [查看日报](./archives/2026-12-09.md) |
 | 2026-12-08 | [查看日报](./archives/2026-12-08.md) |
 | 2026-12-07 | [查看日报](./archives/2026-12-07.md) |
-| 2026-12-06 | [查看日报](./archives/2026-12-06.md) |
